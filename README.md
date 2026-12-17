@@ -1,8 +1,8 @@
 # xQc Slop Prompts
 
-Okay, wait, wait, wait. I said **SWARM IT**. I'm looking at one guy. What is he swarming with? Himself? The button is still broken. Get some guys in there.
+Okay, wait, wait. So I yap for five minutes one time, you put it in a file or whatever, and now I can just say ZERG IT and you know what the fuck to do?
 
-Anyway, I put the words in a repo. Apparently that's Git. Okay.
+That’s a skill? Okay. That’s OP. Put that in the thing. Whatever the fuck the thing is.
 
 ## Put this in the terminal
 
