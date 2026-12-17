@@ -4,11 +4,27 @@ Okay, wait, wait, wait. I said **SWARM IT**. I'm looking at one guy. What is he 
 
 Anyway, I put the words in a repo. Apparently that's Git. Okay.
 
+## Put this in the terminal
+
+### Codex
+
 ```bash
-npx skills add mathlance/xqc-slop-prompts
+npx skills add mathlance/xqc-slop-prompts --agent codex
 ```
 
-Put that in the terminal, pick the words you want, then go say them to your agent. You can also just type `$megacook` in Codex. Now we're cooking.
+Pick the words you want, then type `$megacook` in Codex. Now we're cooking.
+
+### Claude Code
+
+```bash
+npx skills add mathlance/xqc-slop-prompts --agent claude-code
+```
+
+Same thing in Claude Code. Type `/megacook`. Get everybody back to work.
+
+Add `--skill zerg-it` to either command if you just want Zerg It.
+
+## Say the words
 
 | Say this | Okay, now what |
 | --- | --- |
