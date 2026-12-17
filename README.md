@@ -1,19 +1,33 @@
 # xQc Slop Prompts
 
-Unofficial coding-agent skills for swarming a task, cooking up a better version, and getting the damn work done.
+Okay, wait, wait, wait. I said **SWARM IT**. I'm looking at one guy. What is he swarming with? Himself? The button is still broken. Get some guys in there.
+
+Anyway, I put the words in a repo. Apparently that's Git. Okay.
 
 ```bash
 npx skills add mathlance/xqc-slop-prompts
 ```
 
-Pick the skills you want, or add one directly with `--skill megacook`.
+Put that in the terminal, pick the words you want, then go say them to your agent. You can also just type `$megacook` in Codex. Now we're cooking.
 
-| Say this | What the agent does |
-| --- | --- |
-| [**Swarm it**](skills/swarm-it/SKILL.md) | Splits the job among parallel subagents and checks their combined work. |
-| [**Zerg it**](skills/zerg-it/SKILL.md) | Aims for 10× the agents and 10× the effort of a normal swarm. |
-| [**Megacook**](skills/megacook/SKILL.md) | Tries genuinely different versions when there's a choice, then finishes and tests the strongest one. |
-| [**Hallucinate**](skills/hallucinate/SKILL.md) | Invents a surprising twist and makes the smallest playable or runnable version the task calls for. |
-| [**Do the Git thing**](skills/do-the-git-thing/SKILL.md) | Figures out which Git operation the task needs and checks that it worked. |
+## [SWARM IT](skills/swarm-it/SKILL.md)
 
-In Codex, call an installed skill by name, such as `$megacook` or `$zerg-it`. Swarming uses the agent's delegation tools.
+You go fix the menu. You go figure out why the car goes through the wall. You, I need you to actually drive the car. Okay? Now go. All at the same time.
+
+## [ZERG IT](skills/zerg-it/SKILL.md)
+
+Okay, so whatever you were about to do when I said swarm, I want that **ten times**. Ten times the guys, ten times the effort. I wanna hear the fans when I say that word. And somebody better run the damn thing before you tell me it's done.
+
+## [MEGACOOK](skills/megacook/SKILL.md)
+
+If I ask for five versions and you give me the same car five times with different paint, what are we doing? Give me one that drives like a shopping cart. Give me one that makes me scared to turn. Then pick the one I actually wanna drive again and finish that shit.
+
+## [HALLUCINATE](skills/hallucinate/SKILL.md)
+
+You keep giving me a settings menu. Dude. Give the rat a job. What job? I don't know, you're the one I'm asking. Make enough of it that I can play it and tell you if it's stupid.
+
+## [DO THE GIT THING](skills/do-the-git-thing/SKILL.md)
+
+Do the Git thing. The thing where I can get back to the version from before you made the car a boat. Give me whatever the little number is. Thank you.
+
+*Unofficial fan project.*
