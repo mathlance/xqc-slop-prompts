@@ -1,11 +1,11 @@
 ---
 name: megacook
-description: Use when the user says "megacook", "mega cook it", or "$megacook" to explore stronger approaches and finish the best version of the current coding or game-building task.
+description: >-
+  "Megacook", "mega cook it", or $megacook. Take the thing we're building, go way harder on it, and bring back the version that actually works.
 ---
 
 # MEGACOOK
 
-Okay, now megacook it. Figure out the part I actually care about and spend the effort there. If there's more than one real way to make it good, give me versions that feel different when I try them. If I asked for five versions, take five real swings at it.
+Okay, now **megacook** it. Like, really cook it. You got the part I want, right? Go hard on that part. If I asked for a bunch of versions, take a real swing with every one of them. Give me something I can try. I wanna see which one actually works better when I open it.
 
-- Make each version just big enough to tell if it works. Give them the same input, test, or little playtest so you can see which one actually hits. If there's one obvious way through, spend the extra effort on getting that version right and checking the ugly cases.
-- Pick the one that holds up, finish it, and run it again. Give me something I can use and tell me what made that one better. If I asked for a bake-off, leave me the versions I need to compare.
+If we're doing one version, get that one all the way there. Try the part that's most likely to suck before you come back and tell me it's good. If we made versions, run them through the same bit, pick the one that actually feels better, and finish that shit. Let me try it.

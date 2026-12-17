@@ -1,11 +1,11 @@
 ---
 name: do-the-git-thing
-description: Use when the user says "do the Git thing", "git this", or "$do-the-git-thing" to resolve and carry out the Git operation implied by the current coding task.
+description: >-
+  "Do the Git thing", "git this", or $do-the-git-thing. Figure out what Git thing gets the job we're already on moving.
 ---
 
 # DO THE GIT THING
 
-Okay, Git this. Look at the branch and what actually changed. Figure out if I need a way back to this exact version, a separate checkout for somebody else, or the state of a patch we were already talking about. Do the bit that gets me there and give me the handle I can use later.
+Okay, Git this. I said Git last time and it worked. Whatever the fuck the Git thing is for what we're doing right now, look at where we are and do that.
 
-- For a checkpoint, commit the task's intended changes only. For parallel work, give the work its own branch or worktree from the right base. For a handoff, give me the branch or commit and say what changes are still sitting in the checkout.
-- If the brief only tells you to check Git, show me the state first. Keep everybody else's edits safe. If I gave you a remote action, use the branch and destination I asked for. Check the result and tell me exactly where the work ended up.
+If we're saving this version, save our changes in a local commit. If I'm trying to get another guy on it, give him the branch, commit, or checkout he needs. If I'm just asking where the work is, show me where it is. Keep everybody else's shit where it is. If I asked you to send it somewhere, use the place I gave you. Tell me where it ended up so I can get back to it.
