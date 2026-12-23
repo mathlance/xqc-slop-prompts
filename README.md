@@ -32,5 +32,5 @@ Same thing in Claude Code. Type `/megacook`. Get everybody back to work.
 | [**HALLUCINATE**](skills/hallucinate/SKILL.md) | You keep giving me a settings menu. Dude. Give the rat a job. What job? I don't know, you're the one I'm asking. Make enough of it that I can play it and tell you if it's stupid. |
 | [**DO THE GIT THING**](skills/do-the-git-thing/SKILL.md) | Do the Git thing. The thing where I can get back to the version from before you made the car a boat. Give me whatever the little number is. Thank you. |
 | [**YOU'RE FIRED**](skills/youre-fired/SKILL.md) | Okay, you're fired. Tell the new guy what you did, what you broke, and what he's doing next. I already yapped for hours. Talk to him. |
-| [**SWEATSHOP SKILL**](skills/sweatshop-skill/SKILL.md) | Look, you got all the guys in here, let me click on the guy in the corner and see what he's doing. Why is his desk empty? |
+| [**SEE THE GUYS**](skills/see-the-guys/SKILL.md) | Look, you got all the guys in here, let me click on the guy in the corner and see what he's doing. Why is his desk empty? |
 | [**GAUNTLET LOOP**](skills/gauntlet-loop/SKILL.md) | I gave you the picture. Open your thing, look at my picture, fix what's wrong, do it again. |

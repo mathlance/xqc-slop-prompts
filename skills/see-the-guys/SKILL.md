@@ -1,10 +1,10 @@
 ---
-name: sweatshop-skill
+name: see-the-guys
 description: >-
-  "Sweatshop", "sweatshop skill", or $sweatshop-skill. Show me what every agent in the swarm is actually working on in one place.
+  "See the guys" or $see-the-guys. Show me what every agent in the swarm is actually working on in one place.
 ---
 
-# SWEATSHOP SKILL
+# SEE THE GUYS
 
 Okay, wait. I got all these guys working, right? Where are they? Give me the office. Everybody gets his own little cubicle. I wanna click on the guy and see what the fuck he's doing right now.
 
